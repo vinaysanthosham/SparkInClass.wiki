@@ -18,7 +18,8 @@ Class ID: 17
 
 ### Task 2: Create Hive Tables through HQL Script , Use Sqoop to export tables to Relational Databases
 
-1. Creation of table in Hive
+1. Creation of table in mySQL
+![](https://github.com/vinaysanthosham/SparkInClass/blob/master/ICP/ICP6/table%20creation%20sql.PNG)
 2. Export of table to mySQL through scoop
 ![](https://github.com/vinaysanthosham/SparkInClass/blob/master/ICP/ICP6/exporting%20from%20hive%20to%20sql.PNG)
 ![](https://github.com/vinaysanthosham/SparkInClass/blob/master/ICP/ICP6/exporting%20from%20hive%20to%20sql1.PNG)
